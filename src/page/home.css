@@ -1,0 +1,18 @@
+.mainone {
+    width:100%;
+ background-color: blue;
+    height:750px;
+    overflow: scroll;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+}
+.headone{
+    margin-left: 50%;
+}
+.imgone{
+   height: 280px;
+    margin-left: 80px;
+    width: 40%;
+}
